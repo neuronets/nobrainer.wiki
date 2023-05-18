@@ -1,4 +1,4 @@
-### Note on my dir structure
+## Note on my dir structure
 In the following, I’m using links into my home dir from my storage dir in `/om/user/$USER/`. I created these links using:
 
 ```
@@ -9,7 +9,7 @@ ln -s /om/user/$USER/data
 ln -s /om/user/$USER/sw
 ```
 
-### Install nobrainer for development
+## Install nobrainer for development
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.9.2-Linux-x86_64.sh
 sh Miniconda3-py39_4.9.2-Linux-x86_64.sh
@@ -24,7 +24,7 @@ conda install -c conda-forge datalad
 pip install datalad-osf
 ```
 
-### Install trained models
+## Install trained models
 
 ```cd ~/projects
 datalad clone https://github.com/neuronets/trained-models
@@ -69,7 +69,7 @@ srun nobrainer generate --model=~/projects/trained-models/neuronets/braingen/0.1
 ```
 _**NOTE:**_ FAILED (insert error message here)
 
-### Guide
+## Guide
 * 01-getting_started.ipynb - _**PASSED**_
 
 * 02-preparing_training_data.ipynb - _**PASSED**_
@@ -90,6 +90,6 @@ WARNING:tensorflow:Unable to restore custom metric. Please ensure that the layer
 
 (Insert error snapshot here)
 
-### Thoughts
+## Thoughts
 Maybe have a “Recommended workflow for common tasks” section in the README to quickly point users to the state of the art for common data analysis tasks
 
